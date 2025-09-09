@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb_convert
+*.nbconvert.ipynb
+
+# Logs and debug
+*.log
+*.pot
+*.pyc
+*.pkl
+*.h5
+*.sqlite3
+
+# Unit test / coverage reports
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+
+# MacOS
+.DS_Store
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Project-specific
+outputs/       # generated plots
